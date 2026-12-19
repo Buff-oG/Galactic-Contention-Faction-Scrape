@@ -73,15 +73,12 @@ GC_BespinPlatforms_SKM_V2,Bespin Platforms,Skirmish,V2,1,200,501P2_Skirmish,501P
 GC_BespinPlatforms_SKM_V2,Bespin Platforms,Skirmish,V2,1,200,GARP1_Skirmish,GARP1,Grand Army Of The Republic - Phase 1,Grand Army Of The Republic,Skirmish,COMBINED_ARMS,BLUFOR,faction default,True,False
 GC_BespinPlatforms_SKM_V2,Bespin Platforms,Skirmish,V2,2,200,DAS_Skrimish,DAS,Droid Army,Droid Army,Skrimish,COMBINED_ARMS,REDFOR,faction default,True,False
 GC_BespinPlatforms_SKM_V2,Bespin Platforms,Skirmish,V2,2,200,DASO_Skirmish,DASO,Droid Army - Spec Ops,Droid Army - SpecOps,Skirmish,COMBINED_ARMS,REDFOR,faction default,False,False
-GC_BespinPlatforms_Seed,Bespin Platforms,Skirmish,,1,200,501P1_Skirmish,501P1,501st Legion - Phase 1,501st Legion,Skirmish,COMBINED_ARMS,BLUFOR,faction default,False,False
-GC_BespinPlatforms_Seed,Bespin Platforms,Skirmish,,1,200,501P2_Skirmish,501P2,501st Legion - Phase 2,501st Legion,Skirmish,COMBINED_ARMS,BLUFOR,faction default,False,False
-GC_BespinPlatforms_Seed,Bespin Platforms,Skirmish,,1,200,GARP1_Skirmish,GARP1,Grand Army Of The Republic - Phase 1,Grand Army Of The Republic,Skirmish,COMBINED_ARMS,BLUFOR,faction default,False,False
-GC_BespinPlatforms_Seed,Bespin Platforms,Skirmish,,2,200,DAS_Skrimish,DAS,Droid Army,Droid Army,Skrimish,COMBINED_ARMS,REDFOR,faction default,False,False
-GC_BespinPlatforms_Seed,Bespin Platforms,Skirmish,,2,200,DASO_Skirmish,DASO,Droid Army - Spec Ops,Droid Army - SpecOps,Skirmish,COMBINED_ARMS,REDFOR,faction default,False,False
 GC_CityTest,City Test,Training,V1,1,350,DAC_Skirmish,DAC,Droid Army - Camo,Droid Army - Camo,Skirmish,COMBINED_ARMS,REDFOR,faction default,False,False
 GC_CityTest,City Test,Training,V1,1,350,DAS_Skrimish,DAS,Droid Army,Droid Army,Skrimish,COMBINED_ARMS,REDFOR,faction default,False,False
 GC_CityTest,City Test,Training,V1,2,350,91P2_Skirmish,91P2,91st Recon Corps - Phase 2,91st Reconnaissance Corps,Skirmish,COMBINED_ARMS,BLUFOR,faction default,False,False
 GC_CityTest,City Test,Training,V1,2,350,GARP1_Skirmish,GARP1,Grand Army Of The Republic - Phase 1,Grand Army Of The Republic,Skirmish,COMBINED_ARMS,BLUFOR,faction default,False,False
+GC_Coruscant_DO_NOT_PLAY,Coruscant,RINV,V1,1,250,FS_Coruscant_AirAssaultV1_212P2,FS,212th Battalion - Phase 2,212th Battalion,Coruscant_AirAssaultV1_212P2,INFANTRY_AIR_MOBILE,BLUFOR,team default only,True,False
+GC_Coruscant_DO_NOT_PLAY,Coruscant,RINV,V1,2,600,FS_Coruscant_AirAssaultV1_DAS,FS,Droid Army,Droid Army,Coruscant_AirAssaultV1_DAS,COMBINED_ARMS,REDFOR,team default only,True,False
 GC_Coruscant_GLOPS,Coruscant,GLOP,,1,99999,104P1_CombinedArms,104P1,104th 'Wolf Pack' - Phase 1,104th Wolf Pack,CombinedArms,COMBINED_ARMS,BLUFOR,faction default,False,False
 GC_Coruscant_GLOPS,Coruscant,GLOP,,1,99999,104P1_SpecialForces_LO,104P1,104th 'Wolf Pack' - Phase 1,104th Wolf Pack,SpecialForces,SPECIAL_FORCES,BLUFOR,extra type (approx),False,False
 GC_Coruscant_GLOPS,Coruscant,GLOP,,1,99999,104P2_CombinedArms,104P2,104th 'Wolf Pack' - Phase 2,104th Wolf Pack,CombinedArms,COMBINED_ARMS,BLUFOR,faction default,False,False
@@ -185,10 +182,10 @@ GC_Coruscant_Seed_V1,Coruscant,Seed,V1,1,175,CGSTP1_Skirmish,CGSTP1,Coruscant Gu
 GC_Coruscant_Seed_V1,Coruscant,Seed,V1,1,175,CGSTP2_Skirmish,CGSTP2,Coruscant Guard Shock Troops - Phase 2,Shock Troopers,Skirmish,COMBINED_ARMS,BLUFOR,faction default,True,False
 GC_Coruscant_Seed_V1,Coruscant,Seed,V1,2,175,DAS_Skrimish,DAS,Droid Army,Droid Army,Skrimish,COMBINED_ARMS,REDFOR,faction default,True,False
 GC_Coruscant_Seed_V1,Coruscant,Seed,V1,2,175,DASO_Skirmish,DASO,Droid Army - Spec Ops,Droid Army - SpecOps,Skirmish,COMBINED_ARMS,REDFOR,faction default,False,False
-GC_Coruscant_TDM_V1,Coruscant,Skirmish,V1,1,175,CGSTP1_Skirmish,CGSTP1,Coruscant Guard Shock Troops - Phase 1,Shock Troopers,Skirmish,INFANTRY_AIR_MOBILE,BLUFOR,faction default,False,False
-GC_Coruscant_TDM_V1,Coruscant,Skirmish,V1,1,175,CGSTP2_Skirmish,CGSTP2,Coruscant Guard Shock Troops - Phase 2,Shock Troopers,Skirmish,COMBINED_ARMS,BLUFOR,faction default,True,False
-GC_Coruscant_TDM_V1,Coruscant,Skirmish,V1,2,175,DAS_Skrimish,DAS,Droid Army,Droid Army,Skrimish,COMBINED_ARMS,REDFOR,faction default,True,False
-GC_Coruscant_TDM_V1,Coruscant,Skirmish,V1,2,175,DASO_Skirmish,DASO,Droid Army - Spec Ops,Droid Army - SpecOps,Skirmish,COMBINED_ARMS,REDFOR,faction default,False,False
+GC_Coruscant_TDM_V1,Coruscant,TDM,V1,1,175,CGSTP1_Skirmish,CGSTP1,Coruscant Guard Shock Troops - Phase 1,Shock Troopers,Skirmish,INFANTRY_AIR_MOBILE,BLUFOR,faction default,False,False
+GC_Coruscant_TDM_V1,Coruscant,TDM,V1,1,175,CGSTP2_Skirmish,CGSTP2,Coruscant Guard Shock Troops - Phase 2,Shock Troopers,Skirmish,COMBINED_ARMS,BLUFOR,faction default,True,False
+GC_Coruscant_TDM_V1,Coruscant,TDM,V1,2,175,DAS_Skrimish,DAS,Droid Army,Droid Army,Skrimish,COMBINED_ARMS,REDFOR,faction default,True,False
+GC_Coruscant_TDM_V1,Coruscant,TDM,V1,2,175,DASO_Skirmish,DASO,Droid Army - Spec Ops,Droid Army - SpecOps,Skirmish,COMBINED_ARMS,REDFOR,faction default,False,False
 GC_Corvette_AAS_V1,Corvette Assault,Skirmish,V1,1,210,104P1_CombinedArms_MO,104P1,104th 'Wolf Pack' - Phase 1,104th Wolf Pack,CombinedArms,COMBINED_ARMS,BLUFOR,faction default,False,False
 GC_Corvette_AAS_V1,Corvette Assault,Skirmish,V1,1,210,125P2_CombinedArms_MO,125P2,125th 'Doom Legion' - Phase 2,125th 'Doom Legion',CombinedArms,COMBINED_ARMS,BLUFOR,faction default,False,False
 GC_Corvette_AAS_V1,Corvette Assault,Skirmish,V1,1,210,241P2_CombinedArms_MO,241P2,241st Battalion - Phase 2,241st Battalion,CombinedArms,COMBINED_ARMS,BLUFOR,faction default,False,False
@@ -230,7 +227,7 @@ GC_Felucia2_Test,Felucia,RAAS,,1,250,21P2_Armored_MO,21P2,21st Nova Corps - Phas
 GC_Felucia2_Test,Felucia,RAAS,,1,250,327P2_CombinedArms_MO,327P2,327th Star Corps - Phase 2,327th Star Corps,CombinedArms,COMBINED_ARMS,BLUFOR,faction default,False,False
 GC_Felucia2_Test,Felucia,RAAS,,1,250,41P2_SpecialForces_Poncho_MO,41P2,41st Elite Corps - Phase 2,41st Elite Corps,SpecialForces_Poncho,SPECIAL_FORCES,BLUFOR,faction default,False,False
 GC_Felucia2_Test,Felucia,RAAS,,1,250,91P2_Mechanized_MO,91P2,91st Recon Corps - Phase 2,91st Reconnaissance Corps,Mechanized,MECHANIZED,BLUFOR,faction default,False,False
-GC_Felucia2_Test,Felucia,RAAS,,2,250,DAC_Armored_LO,DAC,Droid Army - Camo,Droid Army - Camo,Armored,ARMORED,REDFOR,extra type (approx),False,False
+GC_Felucia2_Test,Felucia,RAAS,,2,250,DAC_Armored_MO,DAC,Droid Army - Camo,Droid Army - Camo,Armored,ARMORED,REDFOR,extra type (approx),False,False
 GC_Felucia2_Test,Felucia,RAAS,,2,250,DAC_Mechanized,DAC,Droid Army - Camo,Droid Army - Camo,Mechanized,MECHANIZED,REDFOR,faction default,False,False
 GC_Felucia2_Test,Felucia,RAAS,,2,250,DAS_CombinedArms_MO,DAS,Droid Army,Droid Army,CombinedArms,COMBINED_ARMS,REDFOR,faction default,True,False
 GC_Felucia2_Test,Felucia,RAAS,,2,250,DASO_AirAssault_MO,DASO,Droid Army - Spec Ops,Droid Army - SpecOps,AirAssault,INFANTRY_AIR_MOBILE,REDFOR,faction default,False,False
@@ -292,7 +289,7 @@ GC_Felucia_RAAS_V1,Felucia,RAAS,V1,1,250,21P2_Armored_MO,21P2,21st Nova Corps - 
 GC_Felucia_RAAS_V1,Felucia,RAAS,V1,1,250,327P2_CombinedArms_MO,327P2,327th Star Corps - Phase 2,327th Star Corps,CombinedArms,COMBINED_ARMS,BLUFOR,faction default,False,False
 GC_Felucia_RAAS_V1,Felucia,RAAS,V1,1,250,41P2_SpecialForces_Poncho_MO,41P2,41st Elite Corps - Phase 2,41st Elite Corps,SpecialForces_Poncho,SPECIAL_FORCES,BLUFOR,faction default,False,False
 GC_Felucia_RAAS_V1,Felucia,RAAS,V1,1,250,91P2_Mechanized_MO,91P2,91st Recon Corps - Phase 2,91st Reconnaissance Corps,Mechanized,MECHANIZED,BLUFOR,faction default,False,False
-GC_Felucia_RAAS_V1,Felucia,RAAS,V1,2,250,DAC_Armored_LO,DAC,Droid Army - Camo,Droid Army - Camo,Armored,ARMORED,REDFOR,extra type (approx),False,False
+GC_Felucia_RAAS_V1,Felucia,RAAS,V1,2,250,DAC_Armored_MO,DAC,Droid Army - Camo,Droid Army - Camo,Armored,ARMORED,REDFOR,extra type (approx),False,False
 GC_Felucia_RAAS_V1,Felucia,RAAS,V1,2,250,DAC_Mechanized,DAC,Droid Army - Camo,Droid Army - Camo,Mechanized,MECHANIZED,REDFOR,faction default,False,False
 GC_Felucia_RAAS_V1,Felucia,RAAS,V1,2,250,DAS_CombinedArms_MO,DAS,Droid Army,Droid Army,CombinedArms,COMBINED_ARMS,REDFOR,faction default,True,False
 GC_Felucia_RAAS_V1,Felucia,RAAS,V1,2,250,DASO_AirAssault_MO,DASO,Droid Army - Spec Ops,Droid Army - SpecOps,AirAssault,INFANTRY_AIR_MOBILE,REDFOR,faction default,False,False
@@ -694,7 +691,6 @@ GC_KaminoTraining_Capture_AllKits_S,KaminoTraining,Skirmish,,2,250,DAS_CombinedA
 GC_KaminoTraining_Capture_AllKits_S,KaminoTraining,Skirmish,,2,250,DASO_CombinedArms,DASO,Droid Army - Spec Ops,Droid Army - SpecOps,CombinedArms,COMBINED_ARMS,REDFOR,faction default,False,False
 GC_KaminoTraining_Capture_DEV,KaminoTraining,Skirmish,,1,500,GARUNCP2_Mechanized,GARUNCP2,Grand Army Of The Republic - Security Forces,Grand Army Of The Republic,Mechanized,LIGHT_INFANTRY,BLUFOR,faction default,True,False
 GC_KaminoTraining_Capture_DEV,KaminoTraining,Skirmish,,2,550,DAS_CombinedArms,DAS,Droid Army,Droid Army,CombinedArms,COMBINED_ARMS,REDFOR,faction default,True,False
-GC_KaminoTraining_Capture_Lego,KaminoTraining,Skirmish,,1,250,GARP1_Lego,GARP1,Grand Army Of The Republic - Phase 1,Lego Clones,Lego,COMBINED_ARMS,BLUFOR,faction default,True,False
 GC_KaminoTraining_Capture_Lego,KaminoTraining,Skirmish,,2,275,CIS_Lego,CIS,CIS,Lego Droids,Lego,COMBINED_ARMS,REDFOR,faction default,True,False
 GC_KaminoTraining_Capture_Room,KaminoTraining,Skirmish,,1,250,501P2_CombinedArms,501P2,501st Legion - Phase 2,501st Legion,CombinedArms,COMBINED_ARMS,BLUFOR,faction default,False,False
 GC_KaminoTraining_Capture_Room,KaminoTraining,Skirmish,,1,250,GARP1_CombinedArms,GARP1,Grand Army Of The Republic - Phase 1,Grand Army Of The Republic,CombinedArms,COMBINED_ARMS,BLUFOR,faction default,True,False
@@ -709,6 +705,16 @@ GC_KaminoTraining_TDM,KaminoTraining,Skirmish,,1,200,GARP1_CombinedArms,GARP1,Gr
 GC_KaminoTraining_TDM,KaminoTraining,Skirmish,,1,200,GEP3_Mechanized,GEP3,Galactic Empire,Galactic Empire,Mechanized,MECHANIZED,PAC,faction default,False,False
 GC_KaminoTraining_TDM,KaminoTraining,Skirmish,,2,250,DAS_CombinedArms,DAS,Droid Army,Droid Army,CombinedArms,COMBINED_ARMS,REDFOR,faction default,True,False
 GC_KaminoTraining_TDM,KaminoTraining,Skirmish,,2,250,DASO_CombinedArms,DASO,Droid Army - Spec Ops,Droid Army - SpecOps,CombinedArms,COMBINED_ARMS,REDFOR,faction default,False,False
+GC_Kashyyyk_Contention_V1,Kashyyyk,Contention,V1,1,300,DAC_AirAssault_MO,DAC,Droid Army - Camo,Droid Army - Camo,AirAssault,INFANTRY_AIR_MOBILE,REDFOR,extra type (exact),False,False
+GC_Kashyyyk_Contention_V1,Kashyyyk,Contention,V1,1,300,DAC_CombinedArms_MO,DAC,Droid Army - Camo,Droid Army - Camo,CombinedArms,COMBINED_ARMS,REDFOR,faction default,True,False
+GC_Kashyyyk_Contention_V1,Kashyyyk,Contention,V1,1,300,DAS_Mechanized_MO,DAS,Droid Army,Droid Army,Mechanized,MECHANIZED,REDFOR,faction default,False,False
+GC_Kashyyyk_Contention_V1,Kashyyyk,Contention,V1,1,300,DAS_SpecialForces_MO,DAS,Droid Army,Droid Army,SpecialForces,SPECIAL_FORCES,REDFOR,extra type (exact),False,False
+GC_Kashyyyk_Contention_V1,Kashyyyk,Contention,V1,1,300,DASO_Armored_MO,DASO,Droid Army - Spec Ops,Droid Army - SpecOps,Armored,ARMORED,REDFOR,faction default,False,False
+GC_Kashyyyk_Contention_V1,Kashyyyk,Contention,V1,2,800,241P2_AirAssault_MD,241P2,241st Battalion - Phase 2,241st Battalion,AirAssault,INFANTRY_AIR_MOBILE,BLUFOR,faction default,False,False
+GC_Kashyyyk_Contention_V1,Kashyyyk,Contention,V1,2,800,327P2_Armored_MD,327P2,327th Star Corps - Phase 2,327th Star Corps,Armored,ARMORED,BLUFOR,faction default,False,False
+GC_Kashyyyk_Contention_V1,Kashyyyk,Contention,V1,2,800,41P2_CombinedArms_MD,41P2,41st Elite Corps - Phase 2,41st Elite Corps,CombinedArms,COMBINED_ARMS,BLUFOR,faction default,True,False
+GC_Kashyyyk_Contention_V1,Kashyyyk,Contention,V1,2,800,501P2_Mechanized_MD,501P2,501st Legion - Phase 2,501st Legion,Mechanized,MECHANIZED,BLUFOR,faction default,False,False
+GC_Kashyyyk_Contention_V1,Kashyyyk,Contention,V1,2,800,91P2_SpecialForces_MD,91P2,91st Recon Corps - Phase 2,91st Reconnaissance Corps,SpecialForces,SPECIAL_FORCES,BLUFOR,faction default,False,False
 GC_Kashyyyk_GLOPS,Kashyyyk,GLOP,,1,99999,104P1_CombinedArms,104P1,104th 'Wolf Pack' - Phase 1,104th Wolf Pack,CombinedArms,COMBINED_ARMS,BLUFOR,faction default,False,False
 GC_Kashyyyk_GLOPS,Kashyyyk,GLOP,,1,99999,104P1_SpecialForces_LO,104P1,104th 'Wolf Pack' - Phase 1,104th Wolf Pack,SpecialForces,SPECIAL_FORCES,BLUFOR,extra type (approx),False,False
 GC_Kashyyyk_GLOPS,Kashyyyk,GLOP,,1,99999,104P2_CombinedArms,104P2,104th 'Wolf Pack' - Phase 2,104th Wolf Pack,CombinedArms,COMBINED_ARMS,BLUFOR,faction default,False,False
@@ -1980,48 +1986,6 @@ GC_SesidEquator_RAAS_V2,Sesid Equator,RAAS,V2,2,350,DAC_SpecialForces_LO,DAC,Dro
 GC_SesidEquator_RAAS_V2,Sesid Equator,RAAS,V2,2,350,DAS_Armored_LO,DAS,Droid Army,Droid Army,Armored,ARMORED,REDFOR,extra type (exact),False,False
 GC_SesidEquator_RAAS_V2,Sesid Equator,RAAS,V2,2,350,DAS_CombinedArms_TF_LO,DAS,Droid Army,Trade Federation,CombinedArms_TF,COMBINED_ARMS,REDFOR,faction default,True,False
 GC_SesidEquator_RAAS_V2,Sesid Equator,RAAS,V2,2,350,DASO_AirAssault_LO,DASO,Droid Army - Spec Ops,Droid Army - SpecOps,AirAssault,INFANTRY_AIR_MOBILE,REDFOR,faction default,False,False
-GC_SesidEquator_RINV_V1,Sesid Equator,RINV,V1,1,1000,DAC_CombinedArms_LO,DAC,Droid Army - Camo,Droid Army - Camo,CombinedArms,COMBINED_ARMS,REDFOR,faction default,True,False
-GC_SesidEquator_RINV_V1,Sesid Equator,RINV,V1,1,1000,DAS_Mechanized_LO,DAS,Droid Army,Droid Army,Mechanized,MECHANIZED,REDFOR,faction default,False,False
-GC_SesidEquator_RINV_V1,Sesid Equator,RINV,V1,1,1000,DAS_SpecialForces_LO,DAS,Droid Army,Droid Army,SpecialForces,SPECIAL_FORCES,REDFOR,extra type (exact),False,False
-GC_SesidEquator_RINV_V1,Sesid Equator,RINV,V1,1,1000,DASO_AirAssault_LO,DASO,Droid Army - Spec Ops,Droid Army - SpecOps,AirAssault,INFANTRY_AIR_MOBILE,REDFOR,faction default,False,False
-GC_SesidEquator_RINV_V1,Sesid Equator,RINV,V1,1,1000,DASO_Armored_LO,DASO,Droid Army - Spec Ops,Droid Army - SpecOps,Armored,ARMORED,REDFOR,extra type (exact),False,False
-GC_SesidEquator_RINV_V1,Sesid Equator,RINV,V1,2,400,104P1_AirAssault_LD,104P1,104th 'Wolf Pack' - Phase 1,104th Wolf Pack,AirAssault,INFANTRY_AIR_MOBILE,BLUFOR,faction default,False,False
-GC_SesidEquator_RINV_V1,Sesid Equator,RINV,V1,2,400,212P2_Mechanized_LD,212P2,212th Battalion - Phase 2,212th Battalion,Mechanized,MECHANIZED,BLUFOR,faction default,False,False
-GC_SesidEquator_RINV_V1,Sesid Equator,RINV,V1,2,400,41P2_SpecialForces_Poncho_LD,41P2,41st Elite Corps - Phase 2,41st Elite Corps,SpecialForces_Poncho,SPECIAL_FORCES,BLUFOR,faction default,False,False
-GC_SesidEquator_RINV_V1,Sesid Equator,RINV,V1,2,400,42P1_CombinedArms_LD,42P1,42nd HEAT Regiment - Phase 1,42nd Heat Regiment,CombinedArms,COMBINED_ARMS,BLUFOR,faction default,True,False
-GC_SesidEquator_RINV_V1,Sesid Equator,RINV,V1,2,400,501P2_Armored_LD,501P2,501st Legion - Phase 2,501st Legion,Armored,ARMORED,BLUFOR,faction default,False,False
-GC_SesidEquator_RINV_V1,Sesid Equator,RINV,V1,2,400,GARUNCP2_Mechanized,GARUNCP2,Grand Army Of The Republic - Security Forces,Grand Army Of The Republic,Mechanized,LIGHT_INFANTRY,BLUFOR,faction default,False,False
-GC_SesidEquator_RINV_V2,Sesid Equator,RINV,V2,1,900,327P2_Mechanized_LO,327P2,327th Star Corps - Phase 2,327th Star Corps,Mechanized,MECHANIZED,BLUFOR,faction default,False,False
-GC_SesidEquator_RINV_V2,Sesid Equator,RINV,V2,1,900,42P1_AirAssault_LO,42P1,42nd HEAT Regiment - Phase 1,42nd Heat Regiment,AirAssault,INFANTRY_AIR_MOBILE,BLUFOR,faction default,False,False
-GC_SesidEquator_RINV_V2,Sesid Equator,RINV,V2,1,900,501P1_CombinedArms_LO,501P1,501st Legion - Phase 1,501st Legion,CombinedArms,COMBINED_ARMS,BLUFOR,faction default,True,False
-GC_SesidEquator_RINV_V2,Sesid Equator,RINV,V2,1,900,91P2_Armored_LO,91P2,91st Recon Corps - Phase 2,91st Reconnaissance Corps,Armored,ARMORED,BLUFOR,faction default,False,False
-GC_SesidEquator_RINV_V2,Sesid Equator,RINV,V2,1,900,GARP1_SpecialForces_LO,GARP1,Grand Army Of The Republic - Phase 1,Grand Army Of The Republic,SpecialForces,SPECIAL_FORCES,BLUFOR,faction default,False,False
-GC_SesidEquator_RINV_V2,Sesid Equator,RINV,V2,2,400,DAC_SpecialForces_LD,DAC,Droid Army - Camo,Droid Army - Camo,SpecialForces,SPECIAL_FORCES,REDFOR,faction default,False,False
-GC_SesidEquator_RINV_V2,Sesid Equator,RINV,V2,2,400,DAS_Mechanized_LD,DAS,Droid Army,Droid Army,Mechanized,MECHANIZED,REDFOR,faction default,False,False
-GC_SesidEquator_RINV_V2,Sesid Equator,RINV,V2,2,400,DASO_AirAssault_LD,DASO,Droid Army - Spec Ops,Droid Army - SpecOps,AirAssault,INFANTRY_AIR_MOBILE,REDFOR,extra type (exact),False,False
-GC_SesidEquator_RINV_V2,Sesid Equator,RINV,V2,2,400,DASO_CombinedArms_LD,DASO,Droid Army - Spec Ops,Droid Army - SpecOps,CombinedArms,COMBINED_ARMS,REDFOR,faction default,True,False
-GC_SesidEquator_RINV_V2,Sesid Equator,RINV,V2,2,400,UDF_SpecialForces_LD,UDF,Umbaran Defense Forces,Umbaran Defense Force,SpecialForces,SPECIAL_FORCES,REDFOR,faction default,False,False
-GC_SesidEquator_RINV_V3,Sesid Equator,RINV,V3,1,1000,DAC_Armored_LO,DAC,Droid Army - Camo,Droid Army - Camo,Armored,ARMORED,REDFOR,faction default,False,False
-GC_SesidEquator_RINV_V3,Sesid Equator,RINV,V3,1,1000,DAC_SpecialForces_LO,DAC,Droid Army - Camo,Droid Army - Camo,SpecialForces,SPECIAL_FORCES,REDFOR,extra type (exact),False,False
-GC_SesidEquator_RINV_V3,Sesid Equator,RINV,V3,1,1000,DAS_CombinedArms_LO,DAS,Droid Army,Droid Army,CombinedArms,COMBINED_ARMS,REDFOR,faction default,True,False
-GC_SesidEquator_RINV_V3,Sesid Equator,RINV,V3,1,1000,DASO_AirAssault_LO,DASO,Droid Army - Spec Ops,Droid Army - SpecOps,AirAssault,INFANTRY_AIR_MOBILE,REDFOR,extra type (exact),False,False
-GC_SesidEquator_RINV_V3,Sesid Equator,RINV,V3,1,1000,DASO_Mechanized_LO,DASO,Droid Army - Spec Ops,Droid Army - SpecOps,Mechanized,MECHANIZED,REDFOR,faction default,False,False
-GC_SesidEquator_RINV_V3,Sesid Equator,RINV,V3,2,400,104P1_CombinedArms_LD,104P1,104th 'Wolf Pack' - Phase 1,104th Wolf Pack,CombinedArms,COMBINED_ARMS,BLUFOR,faction default,True,False
-GC_SesidEquator_RINV_V3,Sesid Equator,RINV,V3,2,400,125P2_SpecialForces_LD,125P2,125th 'Doom Legion' - Phase 2,125th 'Doom Legion',SpecialForces,SPECIAL_FORCES,BLUFOR,faction default,False,False
-GC_SesidEquator_RINV_V3,Sesid Equator,RINV,V3,2,400,241P2_Mechanized_LD,241P2,241st Battalion - Phase 2,241st Battalion,Mechanized,MECHANIZED,BLUFOR,faction default,False,False
-GC_SesidEquator_RINV_V3,Sesid Equator,RINV,V3,2,400,42P1_SpecialForces_LD,42P1,42nd HEAT Regiment - Phase 1,42nd Heat Regiment,SpecialForces,SPECIAL_FORCES,BLUFOR,faction default,False,False
-GC_SesidEquator_RINV_V3,Sesid Equator,RINV,V3,2,400,GARP1_L_Armored_LD,GARP1,Grand Army Of The Republic - Phase 1,Lightning Squadron,L_Armored,ARMORED,BLUFOR,faction default,False,False
-GC_SesidEquator_RINV_V4,Sesid Equator,RINV,V4,1,1000,DAC_AirAssault_LO,DAC,Droid Army - Camo,Droid Army - Camo,AirAssault,INFANTRY_AIR_MOBILE,REDFOR,extra type (exact),False,False
-GC_SesidEquator_RINV_V4,Sesid Equator,RINV,V4,1,1000,DAC_Armored_LO,DAC,Droid Army - Camo,Droid Army - Camo,Armored,ARMORED,REDFOR,faction default,False,False
-GC_SesidEquator_RINV_V4,Sesid Equator,RINV,V4,1,1000,DAS_CombinedArms_TF_LO,DAS,Droid Army,Trade Federation,CombinedArms_TF,COMBINED_ARMS,REDFOR,faction default,True,False
-GC_SesidEquator_RINV_V4,Sesid Equator,RINV,V4,1,1000,DASO_Mechanized_LO,DASO,Droid Army - Spec Ops,Droid Army - SpecOps,Mechanized,MECHANIZED,REDFOR,faction default,False,False
-GC_SesidEquator_RINV_V4,Sesid Equator,RINV,V4,1,1000,DASO_SpecialForces_LO,DASO,Droid Army - Spec Ops,Droid Army - SpecOps,SpecialForces,SPECIAL_FORCES,REDFOR,extra type (exact),False,False
-GC_SesidEquator_RINV_V4,Sesid Equator,RINV,V4,2,400,21P2_CombinedArms_LD,21P2,21st Nova Corps - Phase 2,Galactic Marines,CombinedArms,COMBINED_ARMS,BLUFOR,faction default,True,False
-GC_SesidEquator_RINV_V4,Sesid Equator,RINV,V4,2,400,327P2_SpecialForces_LD,327P2,327th Star Corps - Phase 2,327th Star Corps,SpecialForces,SPECIAL_FORCES,BLUFOR,faction default,False,False
-GC_SesidEquator_RINV_V4,Sesid Equator,RINV,V4,2,400,41P2_Armored_LD,41P2,41st Elite Corps - Phase 2,41st Elite Corps,Armored,ARMORED,BLUFOR,faction default,False,False
-GC_SesidEquator_RINV_V4,Sesid Equator,RINV,V4,2,400,42P1_Mechanized_LD,42P1,42nd HEAT Regiment - Phase 1,42nd Heat Regiment,Mechanized,MECHANIZED,BLUFOR,faction default,False,False
-GC_SesidEquator_RINV_V4,Sesid Equator,RINV,V4,2,400,CGSTP1_AirAssault_LD,CGSTP1,Coruscant Guard Shock Troops - Phase 1,Shock Troopers,AirAssault,INFANTRY_AIR_MOBILE,BLUFOR,faction default,False,False
-GC_SesidEquator_RINV_V4,Sesid Equator,RINV,V4,2,400,GARUNCP2_Mechanized,GARUNCP2,Grand Army Of The Republic - Security Forces,Grand Army Of The Republic,Mechanized,LIGHT_INFANTRY,BLUFOR,faction default,False,False
 GC_SesidEquator_SKM_V2,Sesid Equator,RAAS,V2,1,200,327P2_CombinedArms,327P2,327th Star Corps - Phase 2,327th Star Corps,CombinedArms,COMBINED_ARMS,BLUFOR,faction default,False,False
 GC_SesidEquator_SKM_V2,Sesid Equator,RAAS,V2,1,200,41P1_CombinedArms,41P1,41st Elite Corps - Phase 1,41st Elite Corps,CombinedArms,COMBINED_ARMS,BLUFOR,faction default,False,False
 GC_SesidEquator_SKM_V2,Sesid Equator,RAAS,V2,1,200,41P1_SpecialForces_Poncho_LO,41P1,41st Elite Corps - Phase 1,41st Elite Corps,SpecialForces_Poncho,SPECIAL_FORCES,BLUFOR,extra type (approx),False,False
@@ -2451,6 +2415,18 @@ GC_Tatooine_RINV_V2-R,Tatooine,RINV,,2,700,GEP3_Armored_LD,GEP3,Galactic Empire,
 GC_Tatooine_RINV_V2-R,Tatooine,RINV,,2,700,GEP3_CombinedArms_LD,GEP3,Galactic Empire,Galactic Empire,CombinedArms,COMBINED_ARMS,PAC,faction default,True,False
 GC_Tatooine_RINV_V2-R,Tatooine,RINV,,2,700,GEP3_Mechanized_LD,GEP3,Galactic Empire,Galactic Empire,Mechanized,MECHANIZED,PAC,extra type (exact),False,False
 GC_Tatooine_RINV_V2-R,Tatooine,RINV,,2,700,GEP3_SpecialForces_LD,GEP3,Galactic Empire,Galactic Empire,SpecialForces,SPECIAL_FORCES,PAC,extra type (exact),False,False
+GC_Tatooine_RINV_V4,Tatooine,RINV,V4,1,300,DAC_AirAssault_LO,DAC,Droid Army - Camo,Droid Army - Camo,AirAssault,INFANTRY_AIR_MOBILE,REDFOR,faction default,False,False
+GC_Tatooine_RINV_V4,Tatooine,RINV,V4,1,300,DAG_Armored_LO,DAG,Droid Army - Geonosis,Droid Army - Geonosis,Armored,ARMORED,REDFOR,extra type (exact),False,False
+GC_Tatooine_RINV_V4,Tatooine,RINV,V4,1,300,DAG_CombinedArms_LO,DAG,Droid Army - Geonosis,Droid Army - Geonosis,CombinedArms,COMBINED_ARMS,REDFOR,faction default,True,False
+GC_Tatooine_RINV_V4,Tatooine,RINV,V4,1,300,DASO_Mechanized_LO,DASO,Droid Army - Spec Ops,Droid Army - SpecOps,Mechanized,MECHANIZED,REDFOR,extra type (exact),False,False
+GC_Tatooine_RINV_V4,Tatooine,RINV,V4,1,300,DASO_SpecialForces_LO,DASO,Droid Army - Spec Ops,Droid Army - SpecOps,SpecialForces,SPECIAL_FORCES,REDFOR,faction default,False,False
+GC_Tatooine_RINV_V4,Tatooine,RINV,V4,1,300,TUS_CombinedArms,TUS,Tusken Raiders,Tusken Raiders,CombinedArms,COMBINED_ARMS,INDEPENDENT,faction default,False,False
+GC_Tatooine_RINV_V4,Tatooine,RINV,V4,2,700,104P1_CombinedArms_LD,104P1,104th 'Wolf Pack' - Phase 1,104th Wolf Pack,CombinedArms,COMBINED_ARMS,BLUFOR,faction default,True,False
+GC_Tatooine_RINV_V4,Tatooine,RINV,V4,2,700,125P2_SpecialForces_LD,125P2,125th 'Doom Legion' - Phase 2,125th 'Doom Legion',SpecialForces,SPECIAL_FORCES,BLUFOR,faction default,False,False
+GC_Tatooine_RINV_V4,Tatooine,RINV,V4,2,700,212P1_Armored_LD,212P1,212th Battalion - Phase 1,212th Battalion,Armored,ARMORED,BLUFOR,faction default,False,False
+GC_Tatooine_RINV_V4,Tatooine,RINV,V4,2,700,91P2_AirAssault_LD,91P2,91st Recon Corps - Phase 2,91st Reconnaissance Corps,AirAssault,INFANTRY_AIR_MOBILE,BLUFOR,faction default,False,False
+GC_Tatooine_RINV_V4,Tatooine,RINV,V4,2,700,GARP1_L_Mechanized_LD,GARP1,Grand Army Of The Republic - Phase 1,Lightning Squadron,L_Mechanized,MECHANIZED,BLUFOR,faction default,False,False
+GC_Tatooine_RINV_V4,Tatooine,RINV,V4,2,700,SAR_CombinedArms,SAR,Sa'rim Tusken Raiders,Sa'rimTusken Raiders Tribe,CombinedArms,COMBINED_ARMS,INDEPENDENT,faction default,False,False
 GC_Tatooine_SKM_V1,Tatooine,Skirmish,V1,1,150,212P1_Skirmish,212P1,212th Battalion - Phase 1,212th Battalion,Skirmish,COMBINED_ARMS,BLUFOR,faction default,False,False
 GC_Tatooine_SKM_V1,Tatooine,Skirmish,V1,1,150,212P2_Skirmish,212P2,212th Battalion - Phase 2,212th Battalion,Skirmish,COMBINED_ARMS,BLUFOR,faction default,True,False
 GC_Tatooine_SKM_V1,Tatooine,Skirmish,V1,1,150,DAG_Skirmish,DAG,Droid Army - Geonosis,Droid Army - Geonosis,Skirmish,COMBINED_ARMS,REDFOR,faction default,False,False
@@ -2583,15 +2559,6 @@ GC_VenatorAssault_INV_V1_S,Venator,Invasion,,2,175,DASO_CombinedArms,DASO,Droid 
 GC_VenatorAssault_INV_V1_S,Venator,Invasion,,2,175,GDAR_CombinedArms,GDAR,Grand Droid Army Of The Republic,Grand Droid Army of the Republic,CombinedArms,COMBINED_ARMS,BLUFOR,faction default,False,False
 GC_VenatorAssault_INV_V1_S,Venator,Invasion,,2,175,GEP3_Mechanized,GEP3,Galactic Empire,Galactic Empire,Mechanized,MECHANIZED,PAC,faction default,False,True
 GC_VenatorAssault_INV_V1_S,Venator,Invasion,,2,175,TUS_CombinedArms,TUS,Tusken Raiders,Tusken Raiders,CombinedArms,COMBINED_ARMS,INDEPENDENT,faction default,False,False
-GC_VenatorAssault_SKMSEED,Venator,Skirmish,V1,1,299,104P2_CombinedArms,104P2,104th 'Wolf Pack' - Phase 2,104th Wolf Pack,CombinedArms,COMBINED_ARMS,BLUFOR,faction default,True,False
-GC_VenatorAssault_SKMSEED,Venator,Skirmish,V1,1,299,125P2_CombinedArms,125P2,125th 'Doom Legion' - Phase 2,125th 'Doom Legion',CombinedArms,COMBINED_ARMS,BLUFOR,faction default,False,False
-GC_VenatorAssault_SKMSEED,Venator,Skirmish,V1,1,299,212P1_CombinedArms,212P1,212th Battalion - Phase 1,212th Battalion,CombinedArms,COMBINED_ARMS,BLUFOR,faction default,False,False
-GC_VenatorAssault_SKMSEED,Venator,Skirmish,V1,1,299,212P2_CombinedArms,212P2,212th Battalion - Phase 2,212th Battalion,CombinedArms,COMBINED_ARMS,BLUFOR,faction default,False,False
-GC_VenatorAssault_SKMSEED,Venator,Skirmish,V1,1,299,501P2_CombinedArms,501P2,501st Legion - Phase 2,501st Legion,CombinedArms,COMBINED_ARMS,BLUFOR,faction default,False,False
-GC_VenatorAssault_SKMSEED,Venator,Skirmish,V1,1,299,CGSTP1_CombinedArms,CGSTP1,Coruscant Guard Shock Troops - Phase 1,Shock Troopers,CombinedArms,COMBINED_ARMS,BLUFOR,faction default,False,False
-GC_VenatorAssault_SKMSEED,Venator,Skirmish,V1,1,299,CGSTP2_CombinedArms,CGSTP2,Coruscant Guard Shock Troops - Phase 2,Shock Troopers,CombinedArms,COMBINED_ARMS,BLUFOR,faction default,False,False
-GC_VenatorAssault_SKMSEED,Venator,Skirmish,V1,2,300,DAS_CombinedArms,DAS,Droid Army,Droid Army,CombinedArms,COMBINED_ARMS,REDFOR,faction default,True,False
-GC_VenatorAssault_SKMSEED,Venator,Skirmish,V1,2,300,DASO_CombinedArms,DASO,Droid Army - Spec Ops,Droid Army - SpecOps,CombinedArms,COMBINED_ARMS,REDFOR,faction default,False,False
 GC_VenatorAssault_SKM_V1,Venator,Skirmish,V1,1,175,104P2_CombinedArms,104P2,104th 'Wolf Pack' - Phase 2,104th Wolf Pack,CombinedArms,COMBINED_ARMS,BLUFOR,faction default,True,False
 GC_VenatorAssault_SKM_V1,Venator,Skirmish,V1,1,175,125P2_CombinedArms,125P2,125th 'Doom Legion' - Phase 2,125th 'Doom Legion',CombinedArms,COMBINED_ARMS,BLUFOR,faction default,False,False
 GC_VenatorAssault_SKM_V1,Venator,Skirmish,V1,1,175,212P1_CombinedArms,212P1,212th Battalion - Phase 1,212th Battalion,CombinedArms,COMBINED_ARMS,BLUFOR,faction default,False,False
@@ -2619,6 +2586,15 @@ GC_VenatorAssault_SKM_V1_S,Venator,Skirmish,,2,175,GEO_CombinedArms,GEO,Geonosia
 GC_VenatorAssault_SKM_V1_S,Venator,Skirmish,,2,175,GEP3_Mechanized,GEP3,Galactic Empire,Galactic Empire,Mechanized,MECHANIZED,PAC,faction default,False,True
 GC_VenatorAssault_SKM_V1_S,Venator,Skirmish,,2,175,SAR_CombinedArms,SAR,Sa'rim Tusken Raiders,Sa'rimTusken Raiders Tribe,CombinedArms,COMBINED_ARMS,INDEPENDENT,faction default,False,True
 GC_VenatorAssault_SKM_V1_S,Venator,Skirmish,,2,175,TUS_CombinedArms,TUS,Tusken Raiders,Tusken Raiders,CombinedArms,COMBINED_ARMS,INDEPENDENT,faction default,False,True
+GC_VenatorAssault_SKM_V3,Venator,Skirmish,V3,1,299,104P2_CombinedArms,104P2,104th 'Wolf Pack' - Phase 2,104th Wolf Pack,CombinedArms,COMBINED_ARMS,BLUFOR,faction default,True,False
+GC_VenatorAssault_SKM_V3,Venator,Skirmish,V3,1,299,125P2_CombinedArms,125P2,125th 'Doom Legion' - Phase 2,125th 'Doom Legion',CombinedArms,COMBINED_ARMS,BLUFOR,faction default,False,False
+GC_VenatorAssault_SKM_V3,Venator,Skirmish,V3,1,299,212P1_CombinedArms,212P1,212th Battalion - Phase 1,212th Battalion,CombinedArms,COMBINED_ARMS,BLUFOR,faction default,False,False
+GC_VenatorAssault_SKM_V3,Venator,Skirmish,V3,1,299,212P2_CombinedArms,212P2,212th Battalion - Phase 2,212th Battalion,CombinedArms,COMBINED_ARMS,BLUFOR,faction default,False,False
+GC_VenatorAssault_SKM_V3,Venator,Skirmish,V3,1,299,501P2_CombinedArms,501P2,501st Legion - Phase 2,501st Legion,CombinedArms,COMBINED_ARMS,BLUFOR,faction default,False,False
+GC_VenatorAssault_SKM_V3,Venator,Skirmish,V3,1,299,CGSTP1_CombinedArms,CGSTP1,Coruscant Guard Shock Troops - Phase 1,Shock Troopers,CombinedArms,COMBINED_ARMS,BLUFOR,faction default,False,False
+GC_VenatorAssault_SKM_V3,Venator,Skirmish,V3,1,299,CGSTP2_CombinedArms,CGSTP2,Coruscant Guard Shock Troops - Phase 2,Shock Troopers,CombinedArms,COMBINED_ARMS,BLUFOR,faction default,False,False
+GC_VenatorAssault_SKM_V3,Venator,Skirmish,V3,2,300,DAS_CombinedArms,DAS,Droid Army,Droid Army,CombinedArms,COMBINED_ARMS,REDFOR,faction default,True,False
+GC_VenatorAssault_SKM_V3,Venator,Skirmish,V3,2,300,DASO_CombinedArms,DASO,Droid Army - Spec Ops,Droid Army - SpecOps,CombinedArms,COMBINED_ARMS,REDFOR,faction default,False,False
 GC_VenatorAssault_Seed_V1,Venator,Seed,V1,1,200,212P1_Skirmish,212P1,212th Battalion - Phase 1,212th Battalion,Skirmish,COMBINED_ARMS,BLUFOR,faction default,False,False
 GC_VenatorAssault_Seed_V1,Venator,Seed,V1,1,200,212P2_Skirmish,212P2,212th Battalion - Phase 2,212th Battalion,Skirmish,COMBINED_ARMS,BLUFOR,faction default,False,False
 GC_VenatorAssault_Seed_V1,Venator,Seed,V1,1,200,CGSTP1_Skirmish,CGSTP1,Coruscant Guard Shock Troops - Phase 1,Shock Troopers,Skirmish,INFANTRY_AIR_MOBILE,BLUFOR,faction default,False,False
